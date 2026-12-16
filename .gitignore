@@ -31,3 +31,6 @@ build/
 
 # source file for this project should not get committed, students should not see it
 src/main/java/main/Main.java
+
+# local file for recreating jar from hidden main code
+rebuild-mystery-jar.sh
