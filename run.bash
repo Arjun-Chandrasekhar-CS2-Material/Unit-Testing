@@ -1,2 +1,2 @@
 gradle build -x test
-java -jar build/libs/CS2Lab-Unit-Testing.jar
+java -jar libs/CS2Lab-Mystery.jar
