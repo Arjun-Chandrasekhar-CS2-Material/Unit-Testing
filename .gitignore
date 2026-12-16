@@ -12,6 +12,7 @@
 
 # Package Files #
 *.jar
+!libs/CS2Lab-Mystery.jar
 *.war
 *.nar
 *.ear
@@ -27,3 +28,6 @@ build/
 /bin/
 .classpath
 .project
+
+# source file for this project should not get committed, students should not see it
+src/main/java/main/Main.java
